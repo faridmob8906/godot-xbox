@@ -129,7 +129,7 @@ jobs:
         shell: pwsh
         run: |
           gh release download game-pck --pattern game.pck --dir layout 2>$null
-          if (-not (Test-Path layout\game.pck)) { Write-Warning "No game.pck release asset found; the package will start but show an error." }
+          if (-not (Test-Path layout\game.pck)) { Write-Warning "No game.pck release asset found; the package will start but show an error." }; exit 0
 
       - name: Generate tile assets and manifest
         shell: pwsh

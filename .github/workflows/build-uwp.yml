@@ -136,7 +136,7 @@ jobs:
         run: |
           python tools/uwp/make_assets.py layout/Assets
           $m = Get-Content tools/uwp/AppxManifest.xml -Raw
-          $m = $m.Replace('@PACKAGE_NAME@', 'Zhirnov.Socket').Replace('@PUBLISHER@', 'CN=Zhirnov Studio').Replace('@VERSION@', '0.3.2.0')
+          $m = $m.Replace('@PACKAGE_NAME@', 'Zhirnov.Socket').Replace('@PUBLISHER@', 'CN=Zhirnov Studio').Replace('@VERSION@', '0.3.3.0')
           $m = $m.Replace('@DISPLAY_NAME@', 'Socket').Replace('@PUBLISHER_DISPLAY_NAME@', 'Zhirnov Studio')
           Set-Content -Path layout/AppxManifest.xml -Value $m -Encoding utf8
 
